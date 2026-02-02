@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <title>Coffee Spot — premium coffee</title>
+  <meta name="description" content="Премиальная кофейня: свежая обжарка, авторские напитки, уют и минимализм." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=DM+Serif+Display&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+  <!-- Ambient layers -->
+  <div class="bg">
+    <div class="bg__noise" aria-hidden="true"></div>
+    <div class="bg__orb bg__orb--a" aria-hidden="true"></div>
+    <div class="bg__orb bg__orb--b" aria-hidden="true"></div>
+    <div class="bg__orb bg__orb--c" aria-hidden="true"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <button class="brand" type="button" aria-label="На главную" data-goto="0">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__text">Coffee Spot</span>
+      </button>
+
+      <nav class="nav" aria-label="Навигация">
+        <button class="nav__link" type="button" data-goto="0">Главная</button>
+        <button class="nav__link" type="button" data-goto="1">О нас</button>
+        <button class="nav__link" type="button" data-goto="2">Меню</button>
+        <button class="nav__link" type="button" data-goto="3">Хиты</button>
+        <button class="nav__link" type="button" data-goto="4">Контакты</button>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--ghost" href="tel:+79990000000">
+          <svg class="i"><use href="assets/icons/sprite.svg#i-phone"></use></svg>
+          Позвонить
+        </a>
+        <button class="btn btn--primary" type="button" data-goto="2">
+          <svg class="i"><use href="assets/icons/sprite.svg#i-cup"></use></svg>
+          Меню
+        </button>
+
+        <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Drawer (mobile) -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__panel" role="dialog" aria-label="Меню">
+      <button class="drawer__close" id="drawerClose" aria-label="Закрыть">
+        <svg class="i"><use href="assets/icons/sprite.svg#i-close"></use></svg>
+      </button>
+
+      <button class="drawer__link" type="button" data-goto="0">Главная</button>
+      <button class="drawer__link" type="button" data-goto="1">О нас</button>
+      <button class="drawer__link" type="button" data-goto="2">Меню</button>
+      <button class="drawer__link" type="button" data-goto="3">Хиты</button>
+      <button class="drawer__link" type="button" data-goto="4">Контакты</button>
+
+      <div class="drawer__cta">
+        <a class="btn btn--ghost" href="tel:+79990000000">
+          <svg class="i"><use href="assets/icons/sprite.svg#i-phone"></use></svg>
+          +7 (999) 000-00-00
+        </a>
+        <button class="btn btn--primary" type="button" data-goto="4">
+          <svg class="i"><use href="assets/icons/sprite.svg#i-pin"></use></svg>
+          Адрес
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FULLPAGE -->
+  <main class="fp" id="fp" aria-label="Секции">
+    <div class="fp__viewport">
+      <div class="fp__track" id="fpTrack">
+
+        <!-- 0) HERO -->
+        <section class="fp__section is-active" data-index="0" aria-label="Главная">
+          <div class="container fp__inner" data-depth-stage>
+            <div class="heroSlide">
+              <div class="heroSlide__copy">
+                <div class="kicker" data-depth="18">
+                  <span class="dot"></span>
+                  Premium coffee. Minimal design.
+                </div>
+
+                <h1 class="heroSlide__title" data-depth="44">Кофе, который ощущается как стиль</h1>
+
+                <p class="heroSlide__sub" data-depth="24">
+                  Свежая обжарка, авторские напитки и тихая атмосфера.
+                  Минимализм в деталях — максимум вкуса в чашке.
+                </p>
+
+                <div class="heroSlide__cta" data-depth="28">
+                  <button class="btn btn--primary" type="button" data-goto="2">
+                    <svg class="i"><use href="assets/icons/sprite.svg#i-cup"></use></svg>
+                    Смотреть меню
+                  </button>
+                  <button class="btn btn--ghost" type="button" data-goto="4">
+                    <svg class="i"><use href="assets/icons/sprite.svg#i-route"></use></svg>
+                    Маршрут
+                  </button>
+                </div>
+
+                <div class="heroSlide__chips" data-depth="22">
+                  <span class="chip">
+                    <svg class="i i--sm"><use href="assets/icons/sprite.svg#i-bean"></use></svg>
+                    свежая обжарка
+                  </span>
+                  <span class="chip">
+                    <svg class="i i--sm"><use href="assets/icons/sprite.svg#i-milk"></use></svg>
+                    альтернативное молоко
+                  </span>
+                  <span class="chip">
+                    <svg class="i i--sm"><use href="assets/icons/sprite.svg#i-wifi"></use></svg>
+                    wi-fi & розетки
+                  </span>
+                </div>
+              </div>
+
+              <div class="heroSlide__media" data-tilt data-depth="60">
+                <div class="heroSlide__img" role="img" aria-label="Фото кофейни"></div>
+                <div class="heroSlide__shine" aria-hidden="true"></div>
+
+                <div class="floaters" aria-hidden="true">
+                  <div class="floater floater--bean" data-float data-depth="110"></div>
+                  <div class="floater floater--cube" data-float data-depth="90"></div>
+                  <div class="floater floater--leaf" data-float data-depth="70"></div>
+                </div>
+
+                <div class="heroSlide__badge" data-depth="84">
+                  <div class="heroSlide__badgeTop">
+                    <span class="pill">
+                      <svg class="i i--sm"><use href="assets/icons/sprite.svg#i-spark"></use></svg>
+                      today
+                    </span>
+                    <span class="pill pill--ghost">filter of the day</span>
+                  </div>
+                  <div class="heroSlide__badgeText">
+                    <b>Сезонный напиток</b>
+                    <span>мягкий вкус • тёплый свет • тихая музыка</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="fpHint" data-depth="10">
+              <span class="fpHint__line"></span>
+              <span class="fpHint__text">scroll</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 1) ABOUT -->
+        <section class="fp__section" data-index="1" aria-label="О нас">
+          <div class="container fp__inner" data-depth-stage>
+            <div class="sectionHead">
+              <h2 class="h2" data-depth="44">Премиально — без лишнего</h2>
+              <p class="p" data-depth="18">Только то, что важно: вкус, сервис, атмосфера.</p>
+            </div>
+
+            <div class="grid grid--4" data-depth="28">
+              <article class="card" data-tilt data-depth="26">
+                <div class="card__icon"><svg class="i"><use href="assets/icons/sprite.svg#i-flame"></use></svg></div>
+                <h3 class="card__title">Свежая обжарка</h3>
+                <p class="card__text">Зёрна в точке раскрытия вкуса — без компромиссов.</p>
+              </article>
+
+              <article class="card" data-tilt data-depth="20">
+                <div class="card__icon"><svg class="i"><use href="assets/icons/sprite.svg#i-star"></use></svg></div>
+                <h3 class="card__title">Стабильный вкус</h3>
+                <p class="card__text">Премиум — это повторяемость. Всегда одинаково хорошо.</p>
+              </article>
+
+              <article class="card" data-tilt data-depth="14">
+                <div class="card__icon"><svg class="i"><use href="assets/icons/sprite.svg#i-seat"></use></svg></div>
+                <h3 class="card__title">Тихий уют</h3>
+                <p class="card__text">Спокойно для работы, приятно для встреч.</p>
+              </article>
+
+              <article class="card" data-tilt data-depth="10">
+                <div class="card__icon"><svg class="i"><use href="assets/icons/sprite.svg#i-bolt"></use></svg></div>
+                <h3 class="card__title">Быстро с собой</h3>
+                <p class="card__text">Сервис без очередей — в ритме города.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2) MENU -->
+        <section class="fp__section" data-index="2" aria-label="Меню">
+          <div class="container fp__inner" data-depth-stage>
+            <div class="sectionHead sectionHead--row">
+              <div>
+                <h2 class="h2" data-depth="44">Меню</h2>
+                <p class="p" data-depth="18">Лаконично, но достаточно, чтобы захотелось зайти.</p>
+              </div>
+              <div class="sectionHead__chips" data-depth="22">
+                <span class="chip chip--ghost"><svg class="i i--sm"><use href="assets/icons/sprite.svg#i-milk"></use></svg> oat / coconut / almond</span>
+                <span class="chip chip--ghost"><svg class="i i--sm"><use href="assets/icons/sprite.svg#i-ice"></use></svg> iced options</span>
+              </div>
+            </div>
+
+            <div class="menu" data-depth="24">
+              <div class="menu__col" data-depth="18">
+                <div class="menu__title">Coffee</div>
+
+                <div class="menu__item" data-tilt data-depth="18">
+                  <div><b>Капучино</b><span>классика • плотная текстура</span></div>
+                  <div class="menu__price">290 ₽</div>
+                </div>
+
+                <div class="menu__item" data-tilt data-depth="14">
+                  <div><b>Фильтр дня</b><span>каждый день новый сорт</span></div>
+                  <div class="menu__price">260 ₽</div>
+                </div>
+
+                <div class="menu__item" data-tilt data-depth="10">
+                  <div><b>Латте карамель</b><span>мягкий • уютный</span></div>
+                  <div class="menu__price">340 ₽</div>
+                </div>
+              </div>
+
+              <div class="menu__col" data-depth="14">
+                <div class="menu__title">Dessert</div>
+
+                <div class="menu__item" data-tilt data-depth="18">
+                  <div><b>Чизкейк</b><span>нежный • сливочный</span></div>
+                  <div class="menu__price">320 ₽</div>
+                </div>
+
+                <div class="menu__item" data-tilt data-depth="14">
+                  <div><b>Круассан</b><span>хруст • масло</span></div>
+                  <div class="menu__price">190 ₽</div>
+                </div>
+
+                <div class="menu__item" data-tilt data-depth="10">
+                  <div><b>Брауни</b><span>шоколад • плотный вкус</span></div>
+                  <div class="menu__price">240 ₽</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="sectionCta" data-depth="18">
+              <button class="btn btn--primary" type="button" data-goto="4">
+                <svg class="i"><use href="assets/icons/sprite.svg#i-pin"></use></svg>
+                Контакты
+              </button>
+              <button class="btn btn--ghost" type="button" data-goto="3">
+                <svg class="i"><use href="assets/icons/sprite.svg#i-spark"></use></svg>
+                Хиты
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3) SPECIALS -->
+        <section class="fp__section" data-index="3" aria-label="Хиты">
+          <div class="container fp__inner" data-depth-stage>
+            <div class="sectionHead">
+              <h2 class="h2" data-depth="44">Хиты и сезонное</h2>
+              <p class="p" data-depth="18">Акценты, которые продают. Без перегруза.</p>
+            </div>
+
+            <div class="grid grid--3" data-depth="22">
+              <article class="tile" data-tilt data-depth="24">
+                <div class="tile__top">
+                  <span class="pill pill--accent">hit</span>
+                  <span class="tile__price">360 ₽</span>
+                </div>
+                <h3 class="tile__title">Авторский латте</h3>
+                <p class="tile__text">Лёгкая сладость и специи — идеально вечером.</p>
+              </article>
+
+              <article class="tile" data-tilt data-depth="18">
+                <div class="tile__top">
+                  <span class="pill pill--ghost">season</span>
+                  <span class="tile__price">420 ₽</span>
+                </div>
+                <h3 class="tile__title">Какао silk</h3>
+                <p class="tile__text">Тёплый, плотный, “как плед”. Можно на овсяном.</p>
+              </article>
+
+              <article class="tile" data-tilt data-depth="12">
+                <div class="tile__top">
+                  <span class="pill pill--ghost">new</span>
+                  <span class="tile__price">390 ₽</span>
+                </div>
+                <h3 class="tile__title">Матча-тонник</h3>
+                <p class="tile__text">Свежесть и бодрость без тяжести.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4) CONTACT -->
+        <section class="fp__section" data-index="4" aria-label="Контакты">
+          <div class="container fp__inner" data-depth-stage>
+            <div class="sectionHead sectionHead--row">
+              <div>
+                <h2 class="h2" data-depth="44">Контакты</h2>
+                <p class="p" data-depth="18">Адрес, часы и карта — быстро и понятно.</p>
+              </div>
+              <div class="sectionCta" data-depth="18">
+                <a class="btn btn--ghost" href="tel:+79990000000">
+                  <svg class="i"><use href="assets/icons/sprite.svg#i-phone"></use></svg>
+                  +7 (999) 000-00-00
+                </a>
+                <a class="btn btn--primary" href="https://yandex.ru/maps" target="_blank" rel="noreferrer">
+                  <svg class="i"><use href="assets/icons/sprite.svg#i-route"></use></svg>
+                  Маршрут
+                </a>
+              </div>
+            </div>
+
+            <div class="contact" data-depth="22">
+              <div class="contact__card" data-tilt data-depth="20">
+                <div class="contact__row">
+                  <svg class="i"><use href="assets/icons/sprite.svg#i-pin"></use></svg>
+                  <div><b>Ул. Примерная, 12</b><span>рядом с парком</span></div>
+                </div>
+
+                <div class="contact__row">
+                  <svg class="i"><use href="assets/icons/sprite.svg#i-clock"></use></svg>
+                  <div><b>Ежедневно 8:00 — 22:00</b><span>кофе с собой доступен всегда</span></div>
+                </div>
+
+                <div class="contact__buttons">
+                  <a class="btn btn--primary" href="https://yandex.ru/maps" target="_blank" rel="noreferrer">
+                    <svg class="i"><use href="assets/icons/sprite.svg#i-route"></use></svg>
+                    Маршрут
+                  </a>
+                  <button class="btn btn--ghost" type="button" data-goto="0">
+                    <svg class="i"><use href="assets/icons/sprite.svg#i-spark"></use></svg>
+                    Наверх
+                  </button>
+                </div>
+              </div>
+
+              <div class="map" data-tilt data-depth="14" aria-label="Карта">
+                <iframe
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  src="https://www.google.com/maps?q=55.751244,37.618423&z=14&output=embed"
+                  title="Карта"></iframe>
+              </div>
+            </div>
+
+            <footer class="footer" data-depth="10">
+              <div class="footer__left">
+                <span class="brandMini">
+                  <span class="brand__mark" aria-hidden="true"></span>
+                  Coffee Spot
+                </span>
+                <span class="footer__muted">© <span id="year"></span></span>
+              </div>
+              <div class="footer__right">
+                <button class="footer__link" type="button" data-goto="0">Главная</button>
+                <button class="footer__link" type="button" data-goto="2">Меню</button>
+              </div>
+            </footer>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="fpDots" id="fpDots" aria-label="Переключатель секций"></div>
+  </main>
+
+  <!-- 3D FX canvas (Greta-like layer) -->
+  <canvas id="fx" aria-hidden="true"></canvas>
+
+  <!-- Three.js (global THREE) -->
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+
+  <!-- Our 3D scene -->
+  <script src="assets/js/fx3d.js" defer></script>
+
+  <!-- Page logic -->
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
